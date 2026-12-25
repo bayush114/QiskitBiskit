@@ -1,12 +1,18 @@
-# QiskitBiskit
+# Qiskit Biskit — Twirling a Noisy Coin
 
-2021 Qiskit Fall Fest Quantum Computing Hackathon Project
-The Coin Flip Problem: Twirling a Noisy Coin
+**Qiskit Fall Fest 2021 · Quantum computing hackathon**
 
-We simulate the coin protocol for detecting whether a coin is fair or not, and also simulate amplitude damping noise in this circuit. We then test various methods of approximating error correction, including random twirling and Pauli conjugation.
+A collaborative experiment in simulating a quantum coin protocol under amplitude-damping noise. The team explored random twirling and Pauli conjugation as approaches to mitigating the effects of noise.
 
-Pranav Eswaran
-Varun Nayak
-Adarsh Hullahalli 
-Tejas Saboo
-Ayush Bhattacharya
+## Explore
+
+- [qiskitbiscuit.ipynb](qiskitbiscuit.ipynb) — experiment notebook
+- [HackathonFinalVideo.mp4](HackathonFinalVideo.mp4) — original project presentation
+
+The notebook uses historical Qiskit APIs and is retained for research and learning. Current SDK compatibility and numerical results have not been revalidated.
+
+## Team
+
+Pranav Eswaran · Varun Nayak · Adarsh Hullahalli · Tejas Saboo · Ayush Bhattacharya
+
+**Original repository:** [bayush11/QiskitBiskit](https://github.com/bayush11/QiskitBiskit).
